@@ -45,10 +45,6 @@ Building software and exploring AI-powered development. Interested in full-stack
 
 </div>
 
-## 📚 Learning journey
-
-CS50 learning goals
-
 ## 📊 Activity
 
 <div align="center">
