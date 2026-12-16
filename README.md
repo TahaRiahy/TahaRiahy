@@ -32,16 +32,19 @@ Building software and exploring AI-powered development. Interested in full-stack
 
 ### OpenAI Academy
 
-<a href="https://oaiacademy.credential.net/7056b6dd-42d3-46b3-b2a2-dd2468d22e39"><img width="360" src="assets/certificates/openai-1.svg" alt="OpenAI Academy certificate 1"/></a>
-<a href="https://oaiacademy.credential.net/2425293a-1ac5-420e-a9a1-c4adf2a163cf"><img width="360" src="assets/certificates/openai-2.svg" alt="OpenAI Academy certificate 2"/></a>
-<a href="https://oaiacademy.credential.net/159b40ce-3bd3-455d-a028-6f8a6c7059c4#acc.DMZEwb6R"><img width="360" src="assets/certificates/openai-3.svg" alt="OpenAI Academy certificate 3"/></a>
-<a href="https://oaiacademy.credential.net/5f6bfa67-fe8d-46ce-9c52-b72888ccdf49#acc.fijshF9v"><img width="360" src="assets/certificates/openai-4.svg" alt="OpenAI Academy certificate 4"/></a>
+<img width="145" src="66c208d9-6694-41aa-aa3d-56a73e01f723.webp" alt="AI Foundations"/>
+<img width="145" src="c0e91f74-78fb-4b99-aa35-3c6e60c609ec.webp" alt="Applied AI Foundations"/>
+<img width="145" src="ed567b56-69ec-485e-b4de-45b3d7100a43.webp" alt="Agents and Workflows"/>
 
-### Anthropic Academy
+<img width="320" src="master.encrypted.png" alt="Apply AI at Work pathway certificate"/>
 
-<a href="https://academy.claude.com/verify/88a98a9aa168b95ca5c632e040260fc3"><img width="360" src="assets/certificates/anthropic-1.svg" alt="Anthropic Academy certificate 1"/></a>
-<a href="https://academy.claude.com/verify/771ff886e82ba671fb79d7872f1935f8"><img width="360" src="assets/certificates/anthropic-2.svg" alt="Anthropic Academy certificate 2"/></a>
-<a href="https://academy.claude.com/verify/8c421192f505cdf189c920f9a346c796"><img width="360" src="assets/certificates/anthropic-3.svg" alt="Anthropic Academy certificate 3"/></a>
+[Verify 1](https://oaiacademy.credential.net/7056b6dd-42d3-46b3-b2a2-dd2468d22e39) · [Verify 2](https://oaiacademy.credential.net/2425293a-1ac5-420e-a9a1-c4adf2a163cf) · [Verify 3](https://oaiacademy.credential.net/159b40ce-3bd3-455d-a028-6f8a6c7059c4#acc.DMZEwb6R) · [Verify 4](https://oaiacademy.credential.net/5f6bfa67-fe8d-46ce-9c52-b72888ccdf49#acc.fijshF9v)
+
+### Claude Academy
+
+<a href="https://academy.claude.com/verify/8c421192f505cdf189c920f9a346c796"><img width="220" src="claude-academy-badge-ai-fluency-framework-foundations.png" alt="AI Fluency: Framework and foundations"/></a>
+<a href="https://academy.claude.com/verify/771ff886e82ba671fb79d7872f1935f8"><img width="220" src="claude-academy-badge-claude-code-101%20(1).png" alt="Claude Code 101"/></a>
+<a href="https://academy.claude.com/verify/88a98a9aa168b95ca5c632e040260fc3"><img width="220" src="claude-academy-badge-model-context-protocol-advanced-topics%20(1).png" alt="Model Context Protocol: Advanced topics"/></a>
 
 </div>
 
