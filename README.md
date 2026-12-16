@@ -32,9 +32,9 @@ Building software and exploring AI-powered development. Interested in full-stack
 
 ### OpenAI Academy
 
-<img width="145" src="66c208d9-6694-41aa-aa3d-56a73e01f723.webp" alt="AI Foundations"/>
-<img width="145" src="c0e91f74-78fb-4b99-aa35-3c6e60c609ec.webp" alt="Applied AI Foundations"/>
-<img width="145" src="ed567b56-69ec-485e-b4de-45b3d7100a43.webp" alt="Agents and Workflows"/>
+<img width="145" src="66c208d9-6694-41aa-aa3d-56a73e01f723.png" alt="AI Foundations"/>
+<img width="145" src="c0e91f74-78fb-4b99-aa35-3c6e60c609ec.png" alt="Applied AI Foundations"/>
+<img width="145" src="ed567b56-69ec-485e-b4de-45b3d7100a43.png" alt="Agents and Workflows"/>
 
 <img width="320" src="master.encrypted.png" alt="Apply AI at Work pathway certificate"/>
 
