@@ -26,9 +26,28 @@ Building software and exploring AI-powered development. Interested in full-stack
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
+## 🏆 Certifications & Achievements
+
+<div align="center">
+
+### OpenAI Academy
+
+[![OpenAI Academy — Certificate 1](https://img.shields.io/badge/Certificate%201-Verify-18181b?style=for-the-badge&logo=openai&logoColor=white)](https://oaiacademy.credential.net/7056b6dd-42d3-46b3-b2a2-dd2468d22e39)
+[![OpenAI Academy — Certificate 2](https://img.shields.io/badge/Certificate%202-Verify-18181b?style=for-the-badge&logo=openai&logoColor=white)](https://oaiacademy.credential.net/2425293a-1ac5-420e-a9a1-c4adf2a163cf)
+[![OpenAI Academy — Certificate 3](https://img.shields.io/badge/Certificate%203-Verify-18181b?style=for-the-badge&logo=openai&logoColor=white)](https://oaiacademy.credential.net/159b40ce-3bd3-455d-a028-6f8a6c7059c4#acc.DMZEwb6R)
+[![OpenAI Academy — Certificate 4](https://img.shields.io/badge/Certificate%204-Verify-18181b?style=for-the-badge&logo=openai&logoColor=white)](https://oaiacademy.credential.net/5f6bfa67-fe8d-46ce-9c52-b72888ccdf49#acc.fijshF9v)
+
+### Anthropic Academy
+
+[![Anthropic Academy — Certificate 1](https://img.shields.io/badge/Certificate%201-Verify-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://academy.claude.com/verify/88a98a9aa168b95ca5c632e040260fc3)
+[![Anthropic Academy — Certificate 2](https://img.shields.io/badge/Certificate%202-Verify-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://academy.claude.com/verify/771ff886e82ba671fb79d7872f1935f8)
+[![Anthropic Academy — Certificate 3](https://img.shields.io/badge/Certificate%203-Verify-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://academy.claude.com/verify/8c421192f505cdf189c920f9a346c796)
+
+</div>
+
 ## 📚 Learning journey
 
-OpenAI Academy · Anthropic Academy · Hugging Face · CS50 learning goals
+CS50 learning goals
 
 ## 📊 Activity
 
