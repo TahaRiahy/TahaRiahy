@@ -32,13 +32,12 @@ Building software and exploring AI-powered development. Interested in full-stack
 
 ### OpenAI Academy
 
-<img width="145" src="66c208d9-6694-41aa-aa3d-56a73e01f723.png" alt="AI Foundations"/>
-<img width="145" src="c0e91f74-78fb-4b99-aa35-3c6e60c609ec.png" alt="Applied AI Foundations"/>
-<img width="145" src="ed567b56-69ec-485e-b4de-45b3d7100a43.png" alt="Agents and Workflows"/>
+<a href="https://oaiacademy.credential.net/7056b6dd-42d3-46b3-b2a2-dd2468d22e39#acc.TaDg6BeU"><img width="145" src="66c208d9-6694-41aa-aa3d-56a73e01f723.png" alt="AI Foundations"/></a>
+<a href="https://oaiacademy.credential.net/2425293a-1ac5-420e-a9a1-c4adf2a163cf#acc.J6YOotqa"><img width="145" src="c0e91f74-78fb-4b99-aa35-3c6e60c609ec.png" alt="Applied AI Foundations"/></a>
+<a href="https://oaiacademy.credential.net/159b40ce-3bd3-455d-a028-6f8a6c7059c4#acc.DMZEwb6R"><img width="145" src="ed567b56-69ec-485e-b4de-45b3d7100a43.png" alt="Agents and Workflows"/></a>
 
-<img width="320" src="master.encrypted.png" alt="Apply AI at Work pathway certificate"/>
+<a href="https://oaiacademy.credential.net/5f6bfa67-fe8d-46ce-9c52-b72888ccdf49#acc.fijshF9v"><img width="320" src="master.encrypted.png" alt="Apply AI at Work pathway certificate"/></a>
 
-[Verify 1](https://oaiacademy.credential.net/7056b6dd-42d3-46b3-b2a2-dd2468d22e39) · [Verify 2](https://oaiacademy.credential.net/2425293a-1ac5-420e-a9a1-c4adf2a163cf) · [Verify 3](https://oaiacademy.credential.net/159b40ce-3bd3-455d-a028-6f8a6c7059c4#acc.DMZEwb6R) · [Verify 4](https://oaiacademy.credential.net/5f6bfa67-fe8d-46ce-9c52-b72888ccdf49#acc.fijshF9v)
 
 ### Claude Academy
 
